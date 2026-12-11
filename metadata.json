@@ -1,0 +1,6 @@
+{
+  "name": "Nearby",
+  "description": "Local shops, short reels, live offers, real-time route navigation, and neighborhood commerce.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
